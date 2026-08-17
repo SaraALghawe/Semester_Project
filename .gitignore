@@ -1,0 +1,4 @@
+﻿data/
+models/trained_models/
+src/models/*.pt
+*.zip
